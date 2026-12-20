@@ -1,0 +1,95 @@
+{
+  "chainId": 4663,
+  "name": "Robinhood Chain",
+  "rpc": "https://rpc.mainnet.chain.robinhood.com",
+  "explorer": "https://robinhoodchain.blockscout.com",
+  "deployBlock": 138791057,
+  "contracts": {
+    "shieldedPool": "0x0D8309714E714CdEe4219aeDe1293F5108Ae406A",
+    "groth16Verifier": "0x0d08FE76e404C8b2F505d75b0cFAB2eb1964067F",
+    "uniswapAdapter": "0x35A4D9B00BE28152B9EF43EAd962DfDCD222d6C9",
+    "stealthRegistry": "0x152D29bFE68832C12004E722Ad155198CB69E0c1",
+    "poseidonT2": "0x369b1730A8FA00B0b09A1fd84721FCe530Ca8ECE",
+    "poseidonT3": "0x6eA4E0caD1d37b4DC04f0C4DD57087A82dD664CE",
+    "poseidonT4": "0x5CCC54b25034CA0105E0DbCE33564121CFf55455"
+  },
+  "external": {
+    "poolManager": "0x8366a39CC670B4001A1121B8F6A443A643e40951",
+    "quoter": "0x8Dc178eFB8111BB0973Dd9d722ebeFF267c98F94",
+    "erc6538Registry": "0x6538E6bf4B0eBd30A8Ea093027Ac2422ce5d6538",
+    "erc5564Announcer": "0x55649E01B5Df198D18D95b5cc5051630cfD45564",
+    "weth": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73"
+  },
+  "assets": [
+    {
+      "symbol": "cbBTC",
+      "name": "Coinbase Wrapped BTC",
+      "address": "0xCEC185eB182c47d1bA1EFc84e6959e18cd620Be4",
+      "decimals": 8,
+      "kind": "crypto"
+    },
+    {
+      "symbol": "USDG",
+      "name": "Global Dollar",
+      "address": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+      "decimals": 6,
+      "kind": "crypto"
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "address": "0xd0601CE157Db5bdC3162BbaC2a2C8aF5320D9EEC",
+      "decimals": 18,
+      "kind": "stock"
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "address": "0x322F0929c4625eD5bAd873c95208D54E1c003b2d",
+      "decimals": 18,
+      "kind": "stock"
+    },
+    {
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "address": "0xc0D6457C16Cc70d6790Dd43521C899C87ce02f35",
+      "decimals": 18,
+      "kind": "stock"
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "address": "0x86923f96303D656E4aa86D9d42D1e57ad2023fdC",
+      "decimals": 18,
+      "kind": "stock"
+    },
+    {
+      "symbol": "COIN",
+      "name": "Coinbase",
+      "address": "0x6330D8C3178a418788dF01a47479c0ce7CCF450b",
+      "decimals": 18,
+      "kind": "stock"
+    },
+    {
+      "symbol": "PLTR",
+      "name": "Palantir Technologies",
+      "address": "0x894E1EC2D74FFE5AEF8Dc8A9e84686acCB964F2A",
+      "decimals": 18,
+      "kind": "stock"
+    },
+    {
+      "symbol": "MSTR",
+      "name": "Strategy Inc.",
+      "address": "0xec262a75e413fAfD0dF80480274532C79D42da09",
+      "decimals": 18,
+      "kind": "stock"
+    },
+    {
+      "symbol": "CRCL",
+      "name": "Circle Internet Group",
+      "address": "0xdF0992E440dD0be65BD8439b609d6D4366bf1CB5",
+      "decimals": 18,
+      "kind": "stock"
+    }
+  ]
+}
